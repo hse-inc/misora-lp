@@ -1,0 +1,84 @@
+:root {
+  
+  --color-ink: #0b1420;          
+  --color-main: #025bac;         
+  --color-main-2: #3f7fbd;       
+  --color-accent: #c9a34e;       
+  --color-accent-2: #a9822f;     
+  --color-base: #ffffff;         
+  --color-pale: #eaf1f8;         
+  --color-line: #c6d3e1;         
+  --color-on-dark: #ffffff;      
+  --color-on-dark-line: rgb(255 255 255 / 0.6);
+  --color-error: #c8312b;        
+  --color-shadow: rgb(4 14 30 / 0.28);
+
+  
+  --color-night: #050a12;
+  --color-deep: #04264a;
+  --color-ray: #1a8cf5;
+  --color-gold-light: #e6c987;   
+  --color-mute: #66727f;         
+  --color-faint: rgb(255 255 255 / 0.16);
+  --color-tier-1: #f4f8fc;       
+  --color-tier-2: #e8f0f9;
+  --color-tier-3: #d9e6f4;
+  --color-clear: transparent;
+
+  
+  --bg-dark: linear-gradient(160deg, var(--color-main) 0%, var(--color-ink) 100%);
+  --bg-accent: linear-gradient(90deg, var(--color-main) 0%, var(--color-deep) 100%);
+
+  
+  --stops: var(--color-night) 0%, var(--color-deep) 22%, var(--color-main) 42%, var(--color-ray) 60%, var(--color-main) 74%, var(--color-deep) 86%, var(--color-night) 96%, var(--color-night) 100%;
+
+  
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
+  --font-head: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
+  --font-en: "Oswald", "Noto Sans JP", sans-serif;
+  
+  --fs-min: 13px;
+  
+  --fs-base: clamp(var(--fs-min), min(2.26dvh, 3.85vw), 15px);
+  --fs-ui: max(var(--fs-min), 13px);   
+  --fs-input: 16px;                     
+  --fw-body: 500;                
+  --ls-body: 0.04em;
+  --lh-body: 1.8;
+  --lh-head: 1.32;
+
+  
+  --col: 480px;                  
+  --header-h: 56px;
+  --gutter: 22px;                
+  
+  --sp-1: 0.45em;                
+  --sp-p: calc(var(--sp-1) * 2); 
+  --sp-h: calc(var(--sp-1) * 3); 
+  --sp-g: calc(var(--sp-1) * 5); 
+  --sp-s: calc(var(--sp-1) * 8); 
+  --pad-y: 1.2em;                
+  
+  --box-py: var(--sp-1);                       
+  --box-px: max(16px, var(--sp-p));            
+  --box-py-l: var(--sp-p);                     
+  --box-px-l: max(16px, var(--sp-h));          
+  --gap-icon: clamp(16px, 1.3em, 24px);        
+  
+  --next-h: 0px;                 
+  --radius-pill: 4px;
+  --radius-s: 4px;
+  --shadow-soft: 0 0 10px 0 var(--color-shadow);
+  --shadow-column: 0 0 24px 0 var(--color-shadow);
+
+  
+  --cut: 1.376;
+
+  
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --rise: 32px;                  
+  --dur-in: 700ms;
+  --dur-hover: 300ms;
+}
+
+@media (max-height: 600px) { :root { --pad-y: 0.7em; } }
