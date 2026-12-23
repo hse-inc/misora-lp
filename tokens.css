@@ -17,6 +17,7 @@
   --color-night: #050a12;
   --color-deep: #04264a;
   --color-ray: #1a8cf5;
+  --color-ray-2: #126bc6;       
   --color-gold-light: #e6c987;   
   --color-mute: #66727f;         
   --color-faint: rgb(255 255 255 / 0.16);
@@ -31,6 +32,7 @@
 
   
   --stops: var(--color-night) 0%, var(--color-deep) 22%, var(--color-main) 42%, var(--color-ray) 60%, var(--color-main) 74%, var(--color-deep) 86%, var(--color-night) 96%, var(--color-night) 100%;
+  --stops-read: var(--color-night) 0%, var(--color-deep) 22%, var(--color-main) 42%, var(--color-ray-2) 60%, var(--color-main) 74%, var(--color-deep) 86%, var(--color-night) 96%, var(--color-night) 100%;
 
   
   --font-body: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;

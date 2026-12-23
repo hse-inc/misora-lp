@@ -1,6 +1,7 @@
 @property --ca { syntax: "<angle>"; inherits: false; initial-value: 265deg; }
 .cone { --cx: 50%; --cy: 30%; --to: 265deg; }
 .page.cone, .rail, .intro__half { background: conic-gradient(from var(--ca) at var(--cx) var(--cy), var(--stops)); }
+.page.cone--p5, .page.cone--p8 { background: conic-gradient(from var(--ca) at var(--cx) var(--cy), var(--stops-read)); }
 .page.cone { --ca: var(--to); }
 .cone:has(.slash.is-on) { animation: ray-in 1.5s var(--ease-out); }   
 @keyframes ray-in { from { --ca: calc(var(--to) - 70deg); } }
@@ -161,7 +162,7 @@
 .grow__line { position: absolute; inset: -0.9em 0 0.9em; width: 100%; height: 100%; overflow: visible; clip-path: inset(-10% 100% -10% -5%); transition: clip-path 1.1s cubic-bezier(0.6, 0, 0.3, 1) 0.2s; }
 .grow.is-on .grow__line { clip-path: inset(-10% -5% -10% -5%); }
 .grow__line path, .meet__line path { fill: none; stroke: var(--color-gold-light); stroke-width: 3px; }
-.bar { display: flex; align-items: flex-end; justify-content: center; padding: var(--box-py-l) var(--sp-p); text-align: center; line-height: 1.5; font-weight: 700; transition: clip-path 0.9s cubic-bezier(0.3, 1, 0.4, 1); }
+.bar { display: flex; align-items: flex-end; justify-content: center; padding: var(--box-py-l) var(--box-px); text-align: center; line-height: 1.5; font-weight: 700; transition: clip-path 0.9s cubic-bezier(0.3, 1, 0.4, 1); }
 .bar--a { background: linear-gradient(var(--color-pale), var(--color-base)); color: var(--color-ink); clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0 100%); }
 .bar--b { background: linear-gradient(200deg, var(--color-gold-light), var(--color-accent)); color: var(--color-ink); clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0 100%); }
 .grow.is-on .bar--a { clip-path: polygon(0 56%, 100% 31%, 100% 100%, 0 100%); }
@@ -243,6 +244,12 @@
   .p3__photo { height: 52%; }
   .meet { height: 50%; }
 }
+@media (min-width: 960px) and (min-height: 1000px) {
+  .grow { height: 460px; }
+  .crew__row { height: 260px; }
+  .steps { gap: 3.4em; }
+}
+@media (max-height: 560px) { .p3__photo { height: 34%; } }
 .rail--right { --cx: 76%; --cy: 74%; --ca: 330deg; }
 @media (min-width: 960px) {
   .rail-crest { position: absolute; left: -24%; top: 3%; width: 118%; fill: none; stroke: var(--color-on-dark); stroke-width: 5; opacity: 0.22; overflow: visible; }
