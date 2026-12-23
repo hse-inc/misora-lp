@@ -164,7 +164,7 @@
 .p2__end { position: relative; isolation: isolate; color: var(--color-on-dark); }
 .p2__key { margin-inline: calc(-1 * var(--gutter)); padding: var(--sp-p) var(--gutter); font-size: 1.12em; line-height: 1.5; background: linear-gradient(100deg, var(--color-deep), var(--color-main) 60%, var(--color-ray-2)); border-left: 6px solid var(--color-accent); clip-path: polygon(0 0, 100% 0, 100% 74%, calc(100% - 1em) 100%, 0 100%); }
 
-.p2__work:not(.p5__up) { flex: 1 1 0; min-height: 9.3em; max-height: 19em; }
+.p2__work:not(.p5__up) { flex: 1 1 0; min-height: 9.3em; max-height: 14em; }
 
 #p3, #p5, #p7 { background: linear-gradient(126deg, var(--color-clear) 52%, var(--color-plane) 52% 70%, var(--color-clear) 70% 84%, var(--color-plane) 84%), linear-gradient(var(--color-ground), var(--color-ground)), url("assets/mat-1.jpg") 0 0 / 640px auto; }
 .scene--p3 { filter: drop-shadow(0 3px 0 var(--color-accent)); }
@@ -190,11 +190,12 @@
 .step .body { grid-column: 1 / -1; }
 .step__bg { position: absolute; z-index: -1; left: 0; top: 0; width: 100%; height: calc(100% + 4em); object-fit: cover; }
 .step::after { --t: var(--color-tint-1); content: ""; position: absolute; z-index: -1; inset: 0 0 -4em; background: var(--t); }
+.step--3 .step__bg { height: calc(100% + 14em); }
 .step--1 .step__bg { filter: grayscale(1); }
 .step--2::after { --t: var(--color-tint-2); }
-.step--3::after { --t: var(--color-tint-3); }
+.step--3::after { --t: var(--color-tint-3); bottom: -14em; }
 
-.step--3 { padding-bottom: calc(var(--k) * 2 + var(--sp-1)); clip-path: polygon(0 var(--k), 100% 0, 100% calc(100% - var(--k)), 0 100%); }
+.step--3 { padding-bottom: var(--sp-1); clip-path: polygon(0 var(--k), 100% 0, 100% calc(100% + 14em), 0 calc(100% + 14em)); }
 .step .body { line-height: 1.6; }
 .step__t { font-weight: 900; font-size: 1.5em; line-height: 1.2; letter-spacing: 0.03em; }
 
@@ -218,7 +219,7 @@
 .step__home path { fill: none; stroke: var(--color-gold-light); stroke-width: 6; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.2s cubic-bezier(0.6, 0, 0.3, 1); }
 .steps.is-on .step__home path { stroke-dashoffset: 0; transition-delay: 1s; }
 
-.pay { flex: 1 1 0; min-height: min-content; display: grid; grid-template-rows: 1fr 1.45fr; margin-inline: calc(-1 * var(--gutter)); color: var(--color-on-dark); }
+.pay { flex: 1 1 0; min-height: min-content; max-height: 18em; display: grid; grid-template-rows: 1fr 1.45fr; margin-inline: calc(-1 * var(--gutter)); color: var(--color-on-dark); }
 .pay__a, .pay__b { position: relative; display: grid; align-items: center; padding: var(--sp-p) var(--gutter); overflow: hidden; }
 .pay__a { color: var(--color-ink); background: var(--color-base); }
 .pay__b { background: var(--color-main); }
@@ -237,7 +238,7 @@
 .plan--p5 { right: -60%; top: calc(var(--header-h) - 5em); color: var(--color-ray); }
 
 .plan--p6 { right: -50%; top: calc(var(--header-h) - 2em); }
-.crew { position: relative; isolation: isolate; flex: 1 1 0; min-height: min-content; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: minmax(min-content, 1fr) auto; align-items: end; gap: var(--sp-p) var(--sp-h); margin-inline: calc(-1 * var(--gutter)); padding: 2.4em var(--gutter) 2em; color: var(--color-on-dark); clip-path: polygon(0 1.7em, 100% 0, 100% calc(100% - 1.2em), 0 100%); }
+.crew { position: relative; isolation: isolate; flex: 1 1 0; min-height: min-content; max-height: 21em; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: minmax(min-content, 1fr) auto; align-items: end; gap: var(--sp-p) var(--sp-h); margin-inline: calc(-1 * var(--gutter)); padding: 2.4em var(--gutter) 2em; color: var(--color-on-dark); clip-path: polygon(0 1.7em, 100% 0, 100% calc(100% - 1.2em), 0 100%); }
 
 .crew__row::before { content: ""; position: absolute; z-index: -1; left: calc(-1 * var(--gutter)); right: calc(-1 * var(--gutter)); top: 100%; height: 30em; background: var(--color-deep); }
 .crew__bg { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 0; }
@@ -346,9 +347,6 @@
   .crew__n { font-size: 5.2em; }
   .crew__row { margin-bottom: var(--sp-g); }
   .crew__row svg { width: 208%; margin-inline: -54%; }
-  #p3, #p7 { --pad-y: 2.2em; }
-  #p4 { --pad-y: 2.8em; }
-  #p5 { --pad-y: 3.4em; }
   #p4 .steps { --k: 0.8em; }
   #p4 .p4__who { font-size: 1.4em; }
   #p4 .step__t { font-size: 1.8em; }
