@@ -18,7 +18,9 @@
   --color-deep: #04264a;
   --color-ray: #1a8cf5;
   --color-ray-2: #126bc6;       
+  --color-read: #0a4c93;         
   --color-gold-light: #e6c987;   
+  --color-gold-pale: #f3dda8;    
   --color-mute: #66727f;         
   --color-faint: rgb(255 255 255 / 0.16);
   --color-tier-1: #f4f8fc;       
@@ -32,12 +34,14 @@
 
   
   --stops: var(--color-night) 0%, var(--color-deep) 22%, var(--color-main) 42%, var(--color-ray) 60%, var(--color-main) 74%, var(--color-deep) 86%, var(--color-night) 96%, var(--color-night) 100%;
-  --stops-read: var(--color-night) 0%, var(--color-deep) 22%, var(--color-main) 42%, var(--color-ray-2) 60%, var(--color-main) 74%, var(--color-deep) 86%, var(--color-night) 96%, var(--color-night) 100%;
+  --stops-read: var(--color-night) 0%, var(--color-deep) 22%, var(--color-read) 42%, var(--color-read) 60%, var(--color-read) 74%, var(--color-deep) 86%, var(--color-night) 96%, var(--color-night) 100%;
 
   
   --stops-type: var(--color-night) 0deg, var(--color-deep) 100deg, var(--color-main) 170deg, var(--color-ray) 233deg, var(--color-main) 262deg, var(--color-deep) 292deg, var(--color-night) 334deg, var(--color-night) 360deg;
-  --color-glass: rgb(3 14 30 / 0.74);   
   --color-veil: rgb(4 18 40 / 0.5);     
+  --color-tint-1: rgb(38 46 56 / 0.72);  
+  --color-tint-2: rgb(2 78 150 / 0.8);
+  --color-tint-3: rgb(4 20 44 / 0.54);
   --color-haze: rgb(26 140 245 / 0.2);  
 
   
