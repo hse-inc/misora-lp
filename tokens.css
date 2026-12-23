@@ -35,6 +35,12 @@
   --stops-read: var(--color-night) 0%, var(--color-deep) 22%, var(--color-main) 42%, var(--color-ray-2) 60%, var(--color-main) 74%, var(--color-deep) 86%, var(--color-night) 96%, var(--color-night) 100%;
 
   
+  --stops-type: var(--color-night) 0deg, var(--color-deep) 100deg, var(--color-main) 170deg, var(--color-ray) 233deg, var(--color-main) 262deg, var(--color-deep) 292deg, var(--color-night) 334deg, var(--color-night) 360deg;
+  --color-glass: rgb(3 14 30 / 0.74);   
+  --color-veil: rgb(4 18 40 / 0.5);     
+  --color-haze: rgb(26 140 245 / 0.2);  
+
+  
   --font-body: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
   --font-head: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
   --font-en: "Oswald", "Noto Sans JP", sans-serif;
@@ -84,3 +90,5 @@
 }
 
 @media (max-height: 600px) { :root { --pad-y: 0.7em; } }
+
+@media (min-width: 960px) and (min-height: 860px) { :root { --fs-base: 16.5px; } }
