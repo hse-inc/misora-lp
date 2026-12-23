@@ -39,6 +39,8 @@
   
   --stops-type: var(--color-night) 0deg, var(--color-deep) 100deg, var(--color-main) 170deg, var(--color-ray) 233deg, var(--color-main) 262deg, var(--color-deep) 292deg, var(--color-night) 334deg, var(--color-night) 360deg;
   --color-veil: rgb(4 18 40 / 0.5);     
+  --color-ground: rgb(4 32 68 / 0.8);    
+  --color-plane: rgb(2 104 200 / 0.34);  
   --color-tint-1: rgb(38 46 56 / 0.72);  
   --color-tint-2: rgb(2 78 150 / 0.8);
   --color-tint-3: rgb(4 20 44 / 0.54);
